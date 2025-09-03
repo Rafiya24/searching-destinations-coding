@@ -1,0 +1,16 @@
+/* Write your CSS here */
+.bg-container {
+  height: 100vh;
+  padding: 5px;
+  text-align: center;
+}
+.heading {
+  font-size: 40px;
+  color: #0f172a;
+}
+.items-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 0px;
+}
